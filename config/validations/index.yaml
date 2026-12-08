@@ -652,7 +652,7 @@ _TESTS_:
             - _NAME_: MAPPING_CODES_ENUM
               _SCOPE_: "$.message.catalog['bpp/descriptor'].tags[?(@.code=='retailer_mapping')]"
               attr: "$.list[*].code"
-              var_codes: ["customer_id", "phone_number", "GSTIN", "PAN", "provider_id"]
+              var_codes: ["customer_id", "phone_number", "GSTIN", "PAN", "provider_id", "retailer_classification"]
               _RETURN_: attr all in var_codes
 
         - _NAME_: P2P_MAPPING_NO_CATALOGUE
